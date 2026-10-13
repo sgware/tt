@@ -489,6 +489,8 @@ A `Variable` object defines:
 ```
 {
     "name": "tutorial",
+		"title": "Tutorial",
+		"description": "A simple story about buying a drink that will teach you how to play.",
     "entities": [ # Entity objects # ],
     "variables": [ # Variable objects # ],
     "actions": [ # Action objects # ],
@@ -496,7 +498,7 @@ A `Variable` object defines:
 }
 ```
 A story `World` object defines:
-- The `name` of the story world as a string.
+- The `name`, `title`, and `description` of the story world as strings.
 - An array of [Entity objects](#entity-object) defining the objects that exist
   in the story world.
 - An array of [Variable objects](#variable-object) defining the variables that
