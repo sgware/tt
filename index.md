@@ -19,21 +19,21 @@ agent/agent pairs.
 
 ## Make Your Own Agent: C++
 
-<iframe src="https://www.youtube.com/embed/dk5PO0u4nIE" title="YouTube video player" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/dk5PO0u4nIE" title="YouTube video player" style="width:100%" allowfullscreen></iframe>
 
 Prefer to read this tutorial instead? Check out the
 [Tandem Tales Random Agent (C++)](https://github.com/gsbirch/tt-random-agent-cpp).
 
 ## Make Your Own Agent: Java
 
-<iframe src="https://www.youtube.com/embed/V40RmhVzcoQ" title="YouTube video player" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/V40RmhVzcoQ" title="YouTube video player" style="width:100%" allowfullscreen></iframe>
 
 Prefer to read this tutorial instead? Check out the
 [Tandem Tales Random Agent (Java)](https://github.com/sgware/tt-random-agent-java).
 
 ## Make Your Own Agent: Python
 
-<iframe src="https://www.youtube.com/embed/mAYd6936iq8" title="YouTube video player" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/mAYd6936iq8" title="YouTube video player" style="width:100%" allowfullscreen></iframe>
 
 Prefer to read this tutorial instead? Check out the
 [Tandem Tales Random Agent (Python)](https://github.com/sgware/tt-random-agent-python).
