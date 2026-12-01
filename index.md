@@ -1,5 +1,6 @@
 ---
-title: Tandem Tales for Developers
+title: "Tandem Tales for Developers"
+description: "A collection of source code and documentation for Tandem Tales projects."
 ---
 
 Tandem Tales is a research software platform for creating short interactive
